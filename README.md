@@ -58,7 +58,7 @@ GitHub에 공개한 프로젝트 repo를 분석해 구현 흐름, 주요 커밋,
 | [씬크루](projects/scenecrew.md) | 콘서트 운영 팀의 계획·업무 배정·장비·안전·현장 보고를 AI 제안과 총괄 승인으로 조정하는 WEB/Android 서비스 | 완료 | 완성 |
 | [깃든](projects/gitden.md) | 오픈소스 첫 기여 온보딩 AI 서비스 | 완료 · 우수상 | 완성 |
 | [Pickage](projects/pickage.md) | npm 패키지를 비교하고 PDF·에이전트용 Markdown으로 내보내는 서비스 | 완료 | 완성 |
-| [FirstHome Navigator AI](projects/FirstHome_Navigator_AI.md) | 청약 추천, 자금 계획, AI 코치 서비스 | 완료 · 우수상 | 보강 |
+| [FirstHome Navigator AI](projects/FirstHome_Navigator_AI.md) | 청약 공고·주택형 추천, 공식 PDF 기반 자금 계획, AI 코치 서비스 | 완료 · 우수상 | 완성 |
 | [Green Commit](projects/for_green_commit.md) | 깃든의 개인 MVP에서 출발한 오픈소스 기여 연습 저장소 | 완료 | 보강 |
 | [AI 쇼핑 어시스턴트](projects/shopping_with_ai.md) | 상품 사진 기반 탐지·유사 상품 추천·챗봇 | 완료 | 보강 |
 | [채용 공고 수집 + 자소서 초안 도구](projects/job_find.md) | 채용 공고 수집·관련성 랭킹·AI 자소서 초안 CLI 도구 | 운영 중 | 보강 |
